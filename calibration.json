@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "created_by": "LineScraper",
+  "main_region": {
+    "x": 424,
+    "y": 169,
+    "width": 926,
+    "height": 727
+  },
+  "thread_region": {
+    "x": 1351,
+    "y": 171,
+    "width": 371,
+    "height": 728
+  },
+  "main_scroll_height": 727,
+  "thread_scroll_height": 728
+}

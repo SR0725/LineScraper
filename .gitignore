@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Scraped data / run artifacts（含真實 LINE 對話，不公開）
+runs/
+output/
+example/
+annotations/
+golden/
+*.screen.png
+
+# Logs
+*.log
